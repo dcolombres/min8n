@@ -23,6 +23,8 @@ npm run web
 ```
 Luego abre `http://localhost:3000` en tu navegador.
 
+- <img width="1150" height="819" alt="image" src="https://github.com/user-attachments/assets/3c81998e-5518-4938-845e-7e4f13090cb3" />
+
 ### Modo Interactiva (CLI)
 Inicia la consola de min8n:
 ```bash
@@ -36,6 +38,9 @@ npm start
 - `/quota`: Verifica el estado de tu cuota de Gemini.
 - `/auth <key>`: Actualiza tu clave de Gemini.
 - `/exit`: Sale de la aplicación.
+
+<img width="697" height="384" alt="image" src="https://github.com/user-attachments/assets/51a80a8b-2dbd-4240-b80a-ff15cd86fdfc" />
+
 
 ## Desarrollo
 
